@@ -1,0 +1,5 @@
+while True:
+    roblox = input("why?")
+    if roblox == "banned":
+        for i in range(10):	
+            print("explains me")
